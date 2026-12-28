@@ -4,6 +4,6 @@ __turbopack_load_page_chunks__("/stack", [
   "static/chunks/00u_usser1g._.js",
   "static/chunks/0aerxwct623-q.js",
   "static/chunks/09.-kmph8n.l6.js",
-  "static/chunks/04o3x89s0~bfq.css",
-  "static/chunks/turbopack-039937xzbw3ai.js"
+  "static/chunks/14jl_p7mrz_y..css",
+  "static/chunks/turbopack-0s37dhy~e~fn..js"
 ])
